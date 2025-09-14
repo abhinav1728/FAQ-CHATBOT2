@@ -38,3 +38,6 @@ rich>=13.0.0
 # Web framework (if needed for future web interface)
 fastapi>=0.100.0
 uvicorn>=0.23.0
+
+# Telegram Bot
+python-telegram-bot>=20.0
